@@ -44,14 +44,7 @@ At the expensive levels:
 
 ### 3. Write it
 
-- **Through the public interface**, asserting on results and state. It should survive a refactor that keeps behavior.
-- **Expected values are literals** from the spec or a worked example, not recomputed the way the code computes them.
-- **Straight-line and self-contained**: the values that matter are visible in the test, even if that repeats a line or two.
-- **One behavior per unit test**, with a name that states it, and a failure message that shows expected and actual.
-- **Hermetic**: it passes with the network cable pulled. Control the clock, randomness, ports and temporary folders. Wait for a condition with a deadline, never for a fixed time.
-- **Real code first**, then a fake, then a stub. Keep mocks that check calls for when the call is itself the behavior, such as "sends one email". Needing several doubles means the design or the level is wrong.
-
-For a remote service, test our side: the request we build, how we handle its replies (success, refusal, timeout, garbage), and whether we allow the connection. Fake the service at the network edge. If a fake could drift from the real API, check that in a separate scheduled job that does not block merges.
+Read [writing.md](writing.md) before writing or editing test code: the rules for structure, test doubles and remote services.
 
 ### 4. See it fail
 
@@ -61,32 +54,11 @@ Done when the claim is stated, the test has been red, and it is now green.
 
 ## A test fails or flakes
 
-Start with the claim, before touching the code or the assertion. Read what failed, then pick one:
-
-| What you find | Do |
-|---|---|
-| Our behavior broke | Fix the code; leave the test |
-| The behavior was changed on purpose | Update the test to the new claim |
-| The claim is not about our code, or is covered elsewhere | Propose deleting the check |
-| The claim is ours, but the test relies on something outside our control | Rewrite it to check our side only |
-| The claim is ours, and the result varies by itself | Find the cause: shared state, order, time, a race, a leak |
-
-A race can be a real bug in our code, so explain the cause before changing anything. If you only have a guess, say so and get evidence: the log, a repeat run, better failure output. Retries, longer timeouts and looser assertions hide the cause; use one only once the cause is known and the user agrees.
-
-A flake that cannot be fixed now goes to the user: quarantine it with an owner and a date, or delete it.
+Read [failures.md](failures.md) before touching the code or the assertion: how to find the cause and what to do about each one.
 
 ## Pruning
 
-While working on tests, propose deleting any in the same area that:
-
-- repeat a claim proved at a cheaper level
-- break on refactors while behavior stays the same
-- restate the implementation, or only check that a mock was called
-- prove somebody else's code
-
-Name the claim each one gives up, and let the user decide. Security checks and regression tests for real bugs need a replacement before they go.
-
-Use coverage to find untested risk, not as a target.
+Read [pruning.md](pruning.md) when reviewing or deleting tests, or when you notice a low-value test near the one you are working on.
 
 ## Reporting
 
