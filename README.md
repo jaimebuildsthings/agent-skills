@@ -3,6 +3,7 @@
 My skills for coding agents, in the open [Agent Skills](https://agentskills.io/) format.
 
 - [testing](skills/testing/SKILL.md): decides whether a test is worth having, and the cheapest level that proves it.
+- [technical-docs](skills/technical-docs/SKILL.md): writes and reviews technical documentation that a reader can act on.
 
 ## Install
 
@@ -16,7 +17,7 @@ claude plugin marketplace add jaimebuildsthings/agent-skills
 claude plugin install jaimebuildsthings-skills@jaimebuildsthings
 ```
 
-Update with `claude plugin marketplace update jaimebuildsthings`, then `claude plugin update jaimebuildsthings-skills@jaimebuildsthings`.
+Start a new session, or run `/reload-plugins`, to load it. Update with `claude plugin marketplace update jaimebuildsthings`, then `claude plugin update jaimebuildsthings-skills@jaimebuildsthings`.
 
 </details>
 
@@ -48,9 +49,10 @@ Update with `pi update --extensions`.
 
 ```sh
 hermes skills install jaimebuildsthings/agent-skills/skills/testing
+hermes skills install jaimebuildsthings/agent-skills/skills/technical-docs
 ```
 
-Update with `hermes skills update`.
+Installs one skill per command. Update with `hermes skills update`.
 
 </details>
 
