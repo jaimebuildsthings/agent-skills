@@ -43,7 +43,7 @@ Keep each document to one type. When content of another type creeps in, give it 
 - **One idea per sentence, one topic per paragraph.** A sentence holding a list becomes a list.
 - **Show, then tell.** A working example beats a paragraph about one.
 - **One home per fact.** Link to where a fact already lives, rather than restating it.
-- **Every fact has a source**: the code, a command you ran, or the user. When a fact the reader needs has none, ask, or leave a visible `TODO:` naming the open question. A plausible guess in a document reads as truth.
+- **Every fact has a source**: the code, a command you ran, or the user. When a fact the reader needs has none, ask, or leave a visible `TODO:` naming the open question. This includes small details: a number, a path, a command or how to connect. A plausible guess in a document reads as truth.
 
 Read [style.md](style.md) before polishing sentences, procedures or code samples.
 
