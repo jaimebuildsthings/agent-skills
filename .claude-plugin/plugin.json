@@ -1,0 +1,6 @@
+{
+  "name": "jaimebuildsthings-skills",
+  "description": "Jaime's skills for coding agents.",
+  "author": { "name": "Jaime", "url": "https://github.com/jaimebuildsthings" },
+  "repository": "https://github.com/jaimebuildsthings/agent-skills"
+}

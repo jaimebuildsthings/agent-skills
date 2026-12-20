@@ -1,0 +1,12 @@
+{
+  "name": "jaimebuildsthings",
+  "owner": { "name": "Jaime", "url": "https://github.com/jaimebuildsthings" },
+  "description": "Jaime's skills for coding agents.",
+  "plugins": [
+    {
+      "name": "jaimebuildsthings-skills",
+      "source": "./",
+      "description": "Jaime's skills for coding agents."
+    }
+  ]
+}
