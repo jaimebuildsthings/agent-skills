@@ -55,7 +55,9 @@ Update with `hermes skills update`.
 </details>
 
 <details>
-<summary><strong>Any other agent, or editable files</strong></summary>
+<summary><strong>Any other agent</strong></summary>
+
+**curl**
 
 ```sh
 mkdir -p ~/.agents/skills
@@ -65,6 +67,12 @@ curl -fsSL https://github.com/jaimebuildsthings/agent-skills/archive/main.tar.gz
 
 Use your agent's skills folder if it isn't `~/.agents/skills`. Run it again to update.
 
-Or use Vercel's third-party [`skills`](https://github.com/vercel-labs/skills) package: `npx skills add jaimebuildsthings/agent-skills`.
+**npx skills**
+
+```sh
+npx skills add jaimebuildsthings/agent-skills
+```
+
+Uses Vercel's third-party [`skills`](https://github.com/vercel-labs/skills) package. Update with `npx skills update`.
 
 </details>
